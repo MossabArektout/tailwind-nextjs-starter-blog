@@ -53,7 +53,7 @@
 .token.comment,
 .token.prolog,
 .token.cdata {
-  color: rgb(99, 119, 119);
+  color: rgb(165, 185, 185);
   font-style: italic;
 }
 
